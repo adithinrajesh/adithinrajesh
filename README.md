@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @adithinrajesh
 - 👀 I’m interested in AI and Data Science.
-- 🌱 I’m currently finishing my masters in applied AI.
-- 💞️ I’m looking to collaborate on projects related to Machine learning, Artificial intelligence, Data science and related domains.
+- 🌱 I’m a Computer Science Engineer with an M.Sc in Applied Artificial Intelligence.
 - 📫 How to reach me - Mail me at adithinrajesh@gmail.com
 
 <!---
